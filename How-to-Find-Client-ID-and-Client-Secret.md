@@ -1,5 +1,3 @@
-# How to Find Client ID and Client Secret
-###
 ## First, head over to the [Spotify Developer Website](https://developer.spotify.com/dashboard) and login to your Spotify account.
 ![Find_API_Credentials_Screenshot_1](https://github.com/user-attachments/assets/12f84878-7dc8-4a57-9ef2-c4cc22364a95)
 
