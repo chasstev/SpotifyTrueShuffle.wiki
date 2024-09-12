@@ -1,3 +1,5 @@
-Welcome to the SpotifyTrueShuffle wiki!
+# Welcome to the SpotifyTrueShuffle wiki!
 
-For Documentation: [https://chasstev.github.io/SpotifyTrueShuffle/](https://chasstev.github.io/SpotifyTrueShuffle/)
+## [Info on Spotify Credentials](https://github.com/chasstev/SpotifyTrueShuffle/wiki/How-to-Find-Client-ID-and-Client-Secret) <br/>
+## [Documentation](https:chasstev.github.io/SpotifyTrueShuffle)
+
